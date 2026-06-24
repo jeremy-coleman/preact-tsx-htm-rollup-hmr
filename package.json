@@ -14,7 +14,7 @@
     "devDependencies": {
         "htm":"2.1.1",
         "@codemod/cli":"2.1.5",
-        "@babel/core":"7.4.5",
+        "@babel/core":"7.29.6",
         "babel-plugin-transform-jsx-to-htm": "1.0.0",
         "nollup":"latest",
         "rollup": "latest",
